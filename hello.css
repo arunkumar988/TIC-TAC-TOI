@@ -1,0 +1,71 @@
+*{
+    background-color:lightblue;
+}
+#msg_container{
+    height:600pxpx;
+    width:auto;
+    /* border:2px solid black; */
+    /* height:50vh;
+    width:50vh; */
+    /* display:flex; */
+    align-items:center;
+    /* text-align:end; */
+    justify-content:center;
+    margin-left:500px;
+    margin-top:100px;
+  
+
+
+}
+#btn_container{
+    height:400px;
+    width:400px;
+    /* border:2px solid red; */
+    /* text-align:center; */
+    display:grid;
+    grid-template-rows:1fr 1fr 1fr;
+    grid-template-columns:1fr 1fr 1fr; 
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    
+
+  
+   
+}
+.btn{
+    height:110px;
+    width:110px;
+    background-color:antiquewhite;
+    color:black;
+    /* border:2px solid black; */
+    box-shadow:0 0 10px black;
+    border-radius:5px;
+    border:none;
+    /* grid-template-rows:repeat(3 1fr);
+    grid-template-columns:repeat(3 1fr);  */
+    
+}
+.hello{
+    text-align:center;
+    margin-top:30px;
+    margin-right:60px;
+
+}
+.hide{
+    display:none;
+}
+#new_game{
+    background-color:yellow;
+    font-size:30px;
+    color:black;
+    border-radius:10px;
+
+}
+#reset_btn{
+    background-color:yellow;
+    font-size:30px;
+    border-radius:10px;
+    margin-left:130px;
+    margin-top:30px;
+}
